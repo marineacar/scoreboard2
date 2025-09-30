@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ScoreboardController">
+   <children>
+      <Label fx:id="scoreLabel" layoutX="247.0" layoutY="154.0" onMouseEntered="#handleScoreColor" onMouseExited="#handleScoreColor" text="0:0" textFill="#c416d0">
+         <font>
+            <Font name="Consolas" size="64.0" />
+         </font>
+      </Label>
+      <Button layoutX="71.0" layoutY="142.0" mnemonicParsing="false" onAction="#handleUpHome" prefHeight="99.0" prefWidth="99.0" text="+">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Button>
+      <Button layoutX="417.0" layoutY="142.0" mnemonicParsing="false" onAction="#handleUpAway" prefHeight="99.0" prefWidth="99.0" text="+">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Button>
+      <Button fx:id="resetButton" layoutX="230.0" layoutY="287.0" mnemonicParsing="false" onAction="#handleReset" text="Reset" textFill="#f30707">
+         <font>
+            <Font name="System Bold" size="36.0" />
+         </font>
+      </Button>
+      <Label fx:id="scoreStateLabel" layoutX="191.0" layoutY="64.0" text="Unentschieden" textAlignment="CENTER">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+   </children>
+</Pane>
